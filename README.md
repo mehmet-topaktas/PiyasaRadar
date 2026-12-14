@@ -111,6 +111,7 @@ docker compose up -d --build
 
 ## Project Structure / Proje Yapısı
 
+```text
 .
 ├── main.py                 # Application entry point
 ├── config.py               # Constants and file paths
@@ -120,11 +121,12 @@ docker compose up -d --build
 ├── broker.py               # Binance live orders and balance
 ├── ui/
 │   ├── main_window.py      # Main window and entire interface
-│   └── widgets.py          # MiniChart, StatCard vb.
+│   └── widgets.py          # MiniChart, StatCard, etc.
 ├── requirements.txt
 ├── build_mac.sh
 ├── build_win.bat
 └── README.md
+```
 
 ## License / Lisans
 
