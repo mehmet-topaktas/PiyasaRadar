@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.venv/
+*.key
+twelve_key.json
+binance_keys.json
+settings.json
