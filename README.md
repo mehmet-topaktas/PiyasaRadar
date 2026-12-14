@@ -90,6 +90,15 @@ docker compose up -d --build
     * Timeframes
 
 
+## Screenshot / Ekran Görüntüsü
+
+<img width="1176" height="712" alt="Ekran Resmi 2026-12-14 22 59 00" src="https://github.com/user-attachments/assets/f415ced1-5927-45c4-84d9-377dd0c68072" />
+
+<img width="1177" height="718" alt="Ekran Resmi 2026-12-14 23 01 07" src="https://github.com/user-attachments/assets/0a3d5ea4-979f-47bd-8491-bbe4bb9f147d" />
+
+<img width="1172" height="710" alt="Ekran Resmi 2026-12-14 23 01 26" src="https://github.com/user-attachments/assets/a46be343-3107-4c48-a77e-804513bfb76b" />
+
+
 ## Important Notes / Önemli Notlar
 
 ### English
