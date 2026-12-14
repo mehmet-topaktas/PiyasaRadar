@@ -7,6 +7,8 @@ Desktop application that tracks SMA crossovers, RSI and MACD across **Cryptocurr
 
 Kripto, Borsa İstanbul (BIST) ve ABD hisseleri için SMA kesişim, RSI ve MACD takibi yapan masaüstü uygulaması. Tüm piyasa verileri **PulseMarket** ağ geçidi üzerinden çekilir.
 
+- PulseMarket: [github.com/mehmet-topaktas/PulseMarket](https://github.com/mehmet-topaktas/PulseMarket)
+
 ---
 
 ## Features / Özellikler
